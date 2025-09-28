@@ -1,0 +1,359 @@
+body{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+.black {
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    color: rgba(0, 64, 47);
+    background-color: rgb(255, 255, 255);
+    margin-right: 60px;
+    margin-left: 20px;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 33px;
+}
+
+.logo img {
+    width: 200px;  
+}
+
+.green {
+    border: none;
+    background-color: rgba(0, 64, 47, 1);
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    width: 213px;
+    height: 84px;
+    font-weight: 700;
+}
+
+.button {
+    display: flex;
+}
+
+.login {
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    color: rgba(0, 64, 47);
+    background-color: rgb(255, 255, 255);
+    border-left: 1px solid rgba(0, 64, 47, 0.2);
+    text-align: center;
+    padding-left: 52px;
+    padding-right: 52px;
+}
+
+
+.first_scren {
+    display: flex;
+    background-color: rgba(102, 140, 130, 1);
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 74px;
+    padding-bottom: 74px;
+    
+}
+
+.first_scren img {
+   width: 540px; 
+}
+.text {
+    display: flex;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    flex-direction: column;
+}
+
+.zagolovok{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    margin: 0;
+    margin-bottom: 30px;
+
+}
+
+.provides{
+    margin: 0;
+}
+
+.spisok{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin-top: 18px;
+    font-size: 14px;
+    
+}
+
+.people{
+    display: flex;
+    width: 727px;
+}
+
+.Learn-More{
+    border: none;
+    border-radius: 67px;
+    background-color: rgb(255, 255, 255);
+    color: #08422F;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 24px;    
+}
+
+.blue-screen {
+    display: flex;
+    background-color:rgba(132, 154, 203, 1);
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 74px;
+    padding-bottom: 74px;
+}
+
+.blue text {
+    display: flex;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    flex-direction: column;
+    padding-bottom: 94px;
+}
+
+.Mission{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 11px;
+    margin: 0;
+    margin-bottom: 32px;
+    letter-spacing: 4px;
+}
+
+.health{
+    width: 542px;
+    font-size: 33px;
+}
+
+.Get-started{
+    letter-spacing: 2,2px; 
+    font-size: 12px; 
+    padding: 1px 25px;
+    border-radius: 67px;
+    background-color: rgb(255, 255, 255);
+    color: rgba(132, 154, 203, 1);
+}
+
+.teeth{
+width: 540px;
+}
+
+.besconechnost {
+    width: 30px;
+}
+
+.third-screen {
+    display: flex;
+    background-color: #FFF4E3;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+.third-screen img {
+    width: 434px;
+}
+
+.mind {
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 32px;
+}
+
+.long-text {
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    margin: 0;
+    margin-bottom: 32px;
+}
+
+.Join {
+    border: none;
+    border-radius: 67px;
+    background-color:#00402F;
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 24px;    
+}
+
+.white-scren {
+    display: flex;
+    background-color: #ffffff;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 74px;
+    padding-bottom: 74px; 
+}
+
+.believe {
+font-family: Roboto;
+font-size: 50px;
+line-height: 64px;
+text-align: center;
+
+}
+
+.white-scren img {
+    width: 119px;
+}
+
+.erin {
+    font-family: Roboto;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.screen {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 60px 0;
+}
+
+.zagolovokk {
+    margin-bottom: 23px;
+    font-family: Roboto;
+    font-size: 35px;
+    color: #00402F;
+}
+
+.built-a-private {
+    margin-bottom: 23px;
+    font-family: Roboto;
+    font-size: 16px;
+    color: #00402F;
+}
+
+.znachok {
+    display: flex;
+    justify-content: center;
+}
+
+.Testimonials {
+    margin-top: 119px;
+    background-color: #FFF4E3;
+    padding-bottom: 74px; 
+    text-align: center;
+}
+
+.Testimonials-text{
+    display: flex;
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 50px;
+    align-items: center;
+    justify-content: center; 
+}
+
+.imagessss {
+    display: flex;
+    justify-content: center;
+}
+
+.Testimonials img{
+    width: 317px;
+    padding: 30px;
+}
+
+.red-screen {
+    display: flex;
+    background-color:#522840;
+    justify-content: space-evenly;
+    padding-top: 74px;
+    padding-bottom: 74px; 
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.red-screen img {
+    width: 70px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 74px;
+}
+
+.we-know {
+    display: flex;
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-size: 33px;
+    margin: 0;
+    margin-bottom: 50px;
+}
+
+.GO-TO {
+    border: none;
+    border-radius: 67px;
+    background-color: rgb(255, 255, 255);
+    color: #08422F;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    padding: 1px 24px;   
+}
+
+.last{
+    display: flex;
+    background-color:#ffffff;
+    justify-content: space-evenly;
+    padding-top: 74px;
+    padding-bottom: 74px; 
+    flex-direction: row;
+    align-items: center;
+}
+
+.health { 
+    font-size: 19px;
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+}
+
+.clinical {
+    font-size: 12px;
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+}
+
+.two-texta1 {
+    font-size: 12px;
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+}
+
+.two-texta2 {
+    font-size: 12px;
+    color: #00402F;
+    font-family: "Roboto", sans-serif;
+}
